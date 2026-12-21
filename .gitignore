@@ -1,0 +1,16 @@
+# WorkBuddy 内部数据，不要提交
+.workbuddy/
+.wbapp_*.genie
+
+# Python 运行时缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 临时测试文件
+_env_test.png
+
+# 虚拟环境
+venv/
+.venv/
+env/
